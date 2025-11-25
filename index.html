@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMPN 19 Kota Tangerang</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+    }
+
+    /* HEADER NAVBAR */
+    header {
+      background: #0a6ed1;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h2 {
+      margin: 0;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=1950&q=80') center/cover;
+      height: 380px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 50px 60px;
+      background: white;
+      margin: 30px auto;
+      width: 85%;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    h3 {
+      margin-top: 0;
+      color: #0a6ed1;
+    }
+
+    /* GRID EKSKUL & GURU */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #f3f6fa;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    footer {
+      background: #0a6ed1;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>SMPN 19 Kota Tangerang</h2>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#visimisi">Visi Misi</a>
+      <a href="#sejarah">Sejarah</a>
+      <a href="#ekskul">Ekstrakurikuler</a>
+      <a href="#prestasi">Prestasi</a>
+      <a href="#guru">Daftar Guru</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="beranda">SMPN 19 Kota Tangerang</div>
+
+  <!-- VISI MISI -->
+  <section id="visimisi">
+    <h3>Visi & Misi</h3>
+    <p><strong>Visi:</strong> "Mewujudkan peserta didik yang berkarakter, unggul dalam prestasi, serta berwawasan lingkungan."</p>
+    <p><strong>Misi:</strong></p>
+    <ul>
+      <li>Menanamkan karakter disiplin, tanggung jawab, dan integritas.</li>
+      <li>Mendorong siswa berprestasi dalam akademik dan non-akademik.</li>
+      <li>Mewujudkan sekolah yang bersih, nyaman, dan peduli lingkungan.</li>
+      <li>Menyelenggarakan pembelajaran yang aktif, kreatif, dan inovatif.</li>
+    </ul>
+  </section>
+
+  <!-- SEJARAH -->
+  <section id="sejarah">
+    <h3>Sejarah</h3>
+    <p>SMP Negeri 19 Kota Tangerang mulai beroperasi dan menerima siswa baru pada tahun 1995. Pada masa awal berdirinya, sekolah ini masih menumpang di gedung SD terdekat sebelum akhirnya memiliki gedung sendiri yang megah seperti saat ini.
+
+Pendirian sekolah ini didasari oleh tingginya kebutuhan masyarakat di Kecamatan Cibodas akan akses pendidikan menengah pertama yang berkualitas. Dengan semangat gotong royong antara pemerintah daerah dan masyarakat, SMPN 19 perlahan tumbuh menjadi salah satu institusi pendidikan kebanggaan Kota Tangerang.
+
+Seiring berjalannya waktu, berbagai renovasi dan penambahan fasilitas terus dilakukan. Mulai dari pembangunan laboratorium komputer, masjid sekolah, hingga ruang kelas berbasis multimedia.Hingga saat ini, SMPN 19 Kota Tangerang telah meluluskan ribuan alumni yang tersebar di berbagai sekolah lanjutan atas favorit dan perguruan tinggi ternama, serta berkiprah di berbagai sektor profesional.</p>
+  </section>
+
+  <!-- EKSTRAKURIKULER -->
+  <section id="ekskul">
+    <h3>Ekstrakurikuler</h3>
+    <div class="grid">
+      <div class="card">Pramuka</div>
+      <div class="card">Paskibra</div>
+      <div class="card">Basket</div>
+      <div class="card">Futsal</div>
+      <div class="card">PMR</div>
+      <div class="card">Tari Tradisional</div>
+      <div class="card">English Club</div>
+      <div class="card">Rohani Islam (Rohis)</div>
+    </div>
+  </section>
+
+  <!-- PRESTASI -->
+  <section id="prestasi">
+    <h3>Prestasi</h3>
+    <ul>
+      <li>Juara 1 Lomba Paskibra Kota Tangerang</li>
+      <li>Adiwiyata Tingkat Nasional</li>
+      <li>Finalis Olimpiade Matematika Tingkat Provinsi</li>
+      <li>Juara 1 Lomba Tari Tradisional Se-Kota</li>
+    </ul>
+  </section>
+
+  <!-- GURU -->
+  <section id="guru">
+    <h3>Daftar Guru</h3>
+    <div class="grid">
+      <div class="card">Cucu Komarudin,S.Pd., M.Pd. – Kepala Sekolah</div>
+      <div class="card">Putri Kurnia,M.Pd. – Wakil Bidang Kesiswaan</div>
+      <div class="card">Timour Silalahi,S.Pd. – Matematika</div>
+      <div class="card">Esti Sukaesih,S.Pd. – IPA</div>
+      <div class="card">Rajiman,S.Pd. – IPS</div>
+      <div class="card">Widya Rahmawati,S.Pd. – Bahasa Inggris</div>
+      <div class="card">Sri Winarsih,S.Pd. – Penjaskes</div>
+      <div class="card">Indra Wati,S.Pd. – Seni Budaya</div>
+      <div class="card">Marsum,S.Pd. – PPKn</div>
+      <div class="card">Sri Winarti,M.Pd. – Bahasa Indonesia</div>
+      <div class="card">Tarmidi,S.Pd. – Agama Islam</div>
+      <div class="card">Resti Putri,S.Pd. – Prakarya</div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 SMPN 19 Kota Tangerang — Website Demo
+  </footer>
+</body>
+</html>
